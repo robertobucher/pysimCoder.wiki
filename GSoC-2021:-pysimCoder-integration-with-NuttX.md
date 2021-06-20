@@ -17,6 +17,9 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [NuttX] [added support for GPIO driver to Nucleo F446RE board](https://github.com/apache/incubator-nuttx/pull/3880)
 * [pysimCoder] [updated nuttx.tmf to respect linking by both GCC and plane LD](https://github.com/robertobucher/pysimCoder/pull/10)
 * [NuttX] [added encoder support for Teensy 4.x](https://github.com/apache/incubator-nuttx/pull/3929)
+* [NuttX] [added support for DAC driver to Nucleo F446RE board](https://github.com/apache/incubator-nuttx/pull/3944)
+* [pysimCoder] [added support for DHTXX sensor](https://github.com/robertobucher/pysimCoder/pull/11)
+* [pysimCoder] [Added support for DAC driver](https://github.com/robertobucher/pysimCoder/pull/12)
 
 ## Meetings
 This section contains informations about weekly meetings with project mentors starting the first week of the coding period (meetings before the oficial start of GsoC are not mentioned here). Problems to be discussed on the meeting should also be mentioned here prior to the meeting,
