@@ -30,5 +30,6 @@ This section contains informations about weekly meetings with project mentors st
 * decision to store information about progress and meetings in pysimCoder wiki
 
 ### Meeting 02 - 24. 6. 2021
-* possibility to do another meeting on Monday 21 if problems occur
-
+* present contributions since last meeting (DHT sensor, DAC block, PWM multichannel block and PWM driver for iMXRT)
+* discuss iMXRT PWM driver structure (submodules x outputs in submodule)
+* discuss current sensing implementation (NuttX supports some current sensors like ina219 or ina3221, is there a need for some generic driver?)
