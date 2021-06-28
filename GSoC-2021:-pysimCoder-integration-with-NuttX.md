@@ -20,6 +20,9 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [NuttX] [added support for DAC driver to Nucleo F446RE board](https://github.com/apache/incubator-nuttx/pull/3944)
 * [pysimCoder] [added support for DHTXX sensor](https://github.com/robertobucher/pysimCoder/pull/11)
 * [pysimCoder] [Added support for DAC driver](https://github.com/robertobucher/pysimCoder/pull/12)
+* [pysimCoder] [Updated PWM block to support multiple channels](https://github.com/robertobucher/pysimCoder/pull/13)
+* [NuttX] [FlexPWM support for iMXRT MCU](https://github.com/apache/incubator-nuttx/pull/3980)
+* [NuttX] [boards/arm/imxrt/teensy-4.x: added board level support for GPIO driver](https://github.com/apache/incubator-nuttx/pull/3982)
 
 ## Meetings
 This section contains informations about weekly meetings with project mentors starting the first week of the coding period (meetings before the oficial start of GsoC are not mentioned here). Problems to be discussed on the meeting should also be mentioned here prior to the meeting,
@@ -30,6 +33,6 @@ This section contains informations about weekly meetings with project mentors st
 * decision to store information about progress and meetings in pysimCoder wiki
 
 ### Meeting 02 - 24. 6. 2021
-* present contributions since last meeting (DHT sensor, DAC block, PWM multichannel block and PWM driver for iMXRT)
-* discuss iMXRT PWM driver structure (submodules x outputs in submodule)
-* discuss current sensing implementation (NuttX supports some current sensors like ina219 or ina3221, is there a need for some generic driver?)
+* presented contributions since last meeting (DHT sensor, DAC block, PWM multichannel block and PWM driver for iMXRT)
+* discussed the option to create a single block that would control DC motor
+* discussed the approach with current sensing testing and demonstration
