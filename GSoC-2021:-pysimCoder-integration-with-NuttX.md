@@ -23,6 +23,9 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [pysimCoder] [Updated PWM block to support multiple channels](https://github.com/robertobucher/pysimCoder/pull/13)
 * [NuttX] [FlexPWM support for iMXRT MCU](https://github.com/apache/incubator-nuttx/pull/3980)
 * [NuttX] [boards/arm/imxrt/teensy-4.x: added board level support for GPIO driver](https://github.com/apache/incubator-nuttx/pull/3982)
+* [pysimCoder] [Common: Added switch block for two outputs](https://github.com/robertobucher/pysimCoder/pull/14)
+* [pysimCoder] [NuttX: Fixed problems when using multiple same blocks](https://github.com/robertobucher/pysimCoder/pull/15)
+* [pysimCoder] [Added discrete PID block and TCP Socket TX block](https://github.com/robertobucher/pysimCoder/pull/16)
 
 ## Meetings
 This section contains informations about weekly meetings with project mentors starting the first week of the coding period (meetings before the oficial start of GsoC are not mentioned here). Problems to be discussed on the meeting should also be mentioned here prior to the meeting,
@@ -36,3 +39,11 @@ This section contains informations about weekly meetings with project mentors st
 * presented contributions since last meeting (DHT sensor, DAC block, PWM multichannel block and PWM driver for iMXRT)
 * discussed the option to create a single block that would control DC motor
 * discussed the approach with current sensing testing and demonstration
+
+### Meeting 03 - 1. 7. 2021
+* presented implementation of TCPsocketTx block and real time plotter adjustment to receive data over TCP
+* discussed the tickless mode options in NuttX configuration
+* discussed options of implementing state space controllers 
+
+### Meeting 04 - 8. 7. 2021
+* discuss possible aproaches what to do in blocks when initialization fals (current aproach is to close the device and exit the application, but this might not be the best option when the problem occurs only in nonessential block like TCPsocketTX that sends data to the plotter)
