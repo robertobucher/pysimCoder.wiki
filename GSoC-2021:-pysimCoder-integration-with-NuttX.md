@@ -47,3 +47,5 @@ This section contains informations about weekly meetings with project mentors st
 
 ### Meeting 04 - 8. 7. 2021
 * discuss possible aproaches what to do in blocks when initialization fals (current aproach is to close the device and exit the application, but this might not be the best option when the problem occurs only in nonessential block like TCPsocketTX that sends data to the plotter)
+* present changes to nuttx_ADC block (multiple channel output from ADC), discuss impelementing some of the ADC parameters (number of channels, resolution) to block parameters
+* present updates regarding the tickless mode for iMXRT MCU
