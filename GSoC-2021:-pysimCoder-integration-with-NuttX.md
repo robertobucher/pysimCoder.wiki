@@ -1,5 +1,5 @@
 # NuttX Support for Rapid Control Applications Development with pysimCoder
-This page contains information about project [NuttX Support for Rapid Control Applications Development with pysimCoder](https://summerofcode.withgoogle.com/projects/#4867567685992448) applied by Michal Lenc for 2021 [Google Summer of Code](https://summerofcode.withgoogle.com/) under [The Apache Foundation](https://www.apache.org/). The mentors of this project are Roberto Bucher, Pavel Píša and Brennan Ashton.
+This page contains information about project [NuttX Support for Rapid Control Applications Development with pysimCoder](https://summerofcode.withgoogle.com/projects/#4867567685992448) applied by Michal Lenc for 2021 [Google Summer of Code](https://summerofcode.withgoogle.com/) under [The Apache Foundation](https://www.apache.org/). The mentors of this project are Roberto Bucher, Pavel Píša and Brennan Ashton. In depth week by week update, including problems and demonstrations, can be found in NuttX Github issue [GSoC: NuttX support for pysimCoder (info thread)](https://github.com/apache/incubator-nuttx/issues/3765). Documentation describing compilation of pysimCoder with NuttX with the representative configurations for target platforms will be presented by the end of GSoC period.
 
 ## Project description
 Main goal of the project is to integrate and test pysimCoder support for various kinds of drivers supported by NuttX RTOS. The main target platform is iMXRT1060 MCU, but some other platforms (STM32 or RISC-V MCUs) can also be considered for testing and demonstration. The list of planned implementations includes:
@@ -27,6 +27,9 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [pysimCoder] [NuttX: Fixed problems when using multiple same blocks](https://github.com/robertobucher/pysimCoder/pull/15)
 * [pysimCoder] [Added discrete PID block and TCP Socket TX block](https://github.com/robertobucher/pysimCoder/pull/16)
 
+## Representative outputs from the project
+* [short video demo of DC motor control application](https://www.youtube.com/watch?v=6HlGk3ecPNQ&feature=emb_title) using [BaseBoard for Teensy-4.1 with iMXRT MCU](https://gitlab.com/pikron/projects/imxrt-devel/-/wikis/teensy_bb)
+
 ## Meetings
 This section contains informations about weekly meetings with project mentors starting the first week of the coding period (meetings before the oficial start of GsoC are not mentioned here). Problems to be discussed on the meeting should also be mentioned here prior to the meeting,
 ### Meeting 01 – 10. 6. 2021
@@ -46,6 +49,9 @@ This section contains informations about weekly meetings with project mentors st
 * discussed options of implementing state space controllers 
 
 ### Meeting 04 - 8. 7. 2021
-* discuss possible aproaches what to do in blocks when initialization fals (current aproach is to close the device and exit the application, but this might not be the best option when the problem occurs only in nonessential block like TCPsocketTX that sends data to the plotter)
-* present changes to nuttx_ADC block (multiple channel output from ADC), discuss impelementing some of the ADC parameters (number of channels, resolution) to block parameters
-* present updates regarding the tickless mode for iMXRT MCU
+* discussed possible aproaches what to do in blocks when initialization fals (current aproach is to close the device and exit the application, but this might not be the best option when the problem occurs only in nonessential block like TCPsocketTX that sends data to the plotter)
+* presented changes to nuttx_ADC block (multiple channel output from ADC), discuss impelementing some of the ADC parameters (number of channels, resolution) to block parameters
+* presented updates regarding the tickless mode for iMXRT MCU
+
+### Meeting 05 - 15. 7. 2021
+* present finished tickless mode for iMXRT MCU
