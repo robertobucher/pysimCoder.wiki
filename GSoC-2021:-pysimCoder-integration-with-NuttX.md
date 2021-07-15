@@ -26,6 +26,7 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [pysimCoder] [Common: Added switch block for two outputs](https://github.com/robertobucher/pysimCoder/pull/14)
 * [pysimCoder] [NuttX: Fixed problems when using multiple same blocks](https://github.com/robertobucher/pysimCoder/pull/15)
 * [pysimCoder] [Added discrete PID block and TCP Socket TX block](https://github.com/robertobucher/pysimCoder/pull/16)
+* [NuttX] [Added Tickless mode support for iMXRT MCU](https://github.com/apache/incubator-nuttx/pull/4138)
 
 ## Representative outputs from the project
 * [short video demo of DC motor control application](https://www.youtube.com/watch?v=6HlGk3ecPNQ&feature=emb_title) using [BaseBoard for Teensy-4.1 with iMXRT MCU](https://gitlab.com/pikron/projects/imxrt-devel/-/wikis/teensy_bb)
@@ -55,3 +56,4 @@ This section contains informations about weekly meetings with project mentors st
 
 ### Meeting 05 - 15. 7. 2021
 * present finished tickless mode for iMXRT MCU
+* discuss upcoming PMSM demo application 
