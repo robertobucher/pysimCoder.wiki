@@ -51,9 +51,13 @@ This section contains informations about weekly meetings with project mentors st
 
 ### Meeting 04 - 8. 7. 2021
 * discussed possible aproaches what to do in blocks when initialization fals (current aproach is to close the device and exit the application, but this might not be the best option when the problem occurs only in nonessential block like TCPsocketTX that sends data to the plotter)
-* presented changes to nuttx_ADC block (multiple channel output from ADC), discuss impelementing some of the ADC parameters (number of channels, resolution) to block parameters
+* presented changes to nuttx_ADC block (multiple channel output from ADC), discuss implementing some of the ADC parameters (number of channels, resolution) to block parameters
 * presented updates regarding the tickless mode for iMXRT MCU
 
 ### Meeting 05 - 15. 7. 2021
-* present finished tickless mode for iMXRT MCU
-* discuss upcoming PMSM demo application 
+* presented finisheded tickless mode for iMXRT MCU
+* discussed upcoming PMSM demo application
+
+### Meeting 06 - 22. 7. 2021
+* discuss recent changes to PWM block and the approach to ADC multichannel block
+* discuss external hardware triggering for ADC
