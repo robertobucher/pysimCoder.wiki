@@ -27,6 +27,8 @@ This list contains contributions to pysimCoder and NuttX project during GSoC per
 * [pysimCoder] [NuttX: Fixed problems when using multiple same blocks](https://github.com/robertobucher/pysimCoder/pull/15)
 * [pysimCoder] [Added discrete PID block and TCP Socket TX block](https://github.com/robertobucher/pysimCoder/pull/16)
 * [NuttX] [Added Tickless mode support for iMXRT MCU](https://github.com/apache/incubator-nuttx/pull/4138)
+* [pysimCoder] [Update nuttx_PWM.c file to support multiple PWM blocks](https://github.com/robertobucher/pysimCoder/pull/20)
+* [NuttX] [pwm: add option to break the loops when using multiple PWM channels](https://github.com/apache/incubator-nuttx/pull/4227)
 
 ## Representative outputs from the project
 * [short video demo of DC motor control application](https://www.youtube.com/watch?v=6HlGk3ecPNQ&feature=emb_title) using [BaseBoard for Teensy-4.1 with iMXRT MCU](https://gitlab.com/pikron/projects/imxrt-devel/-/wikis/teensy_bb)
@@ -59,5 +61,5 @@ This section contains informations about weekly meetings with project mentors st
 * discussed upcoming PMSM demo application
 
 ### Meeting 06 - 22. 7. 2021
-* discuss recent changes to PWM block and the approach to ADC multichannel block
-* discuss external hardware triggering for ADC
+* discussed recent changes to PWM block and the approach to ADC multichannel block (resulted in adding new ioctl command for ADC driver and terminating loops in PWM drivers when channel number is -1)
+* discussed external hardware triggering for ADC
