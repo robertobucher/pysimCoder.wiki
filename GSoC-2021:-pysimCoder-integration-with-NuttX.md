@@ -65,3 +65,7 @@ This section contains informations about weekly meetings with project mentors st
 ### Meeting 06 - 22. 7. 2021
 * discussed recent changes to PWM block and the approach to ADC multichannel block (resulted in adding new ioctl command for ADC driver and terminating loops in PWM drivers when channel number is -1)
 * discussed external hardware triggering for ADC
+
+### Meeting 07 - 5. 8. 2021
+* discuss NuttX Documentation for pysimCoder integration
+* present current progress with PMSM application example
