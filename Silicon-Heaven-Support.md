@@ -43,7 +43,37 @@ Silicon Heaven options can be setup in pysimCoder settings under **SHV Support**
 - SHV Device ID: device name (user choice)
 - SHV Device Mount Point: mount point to broker tree, application will be under path mount_point/device_id
 
+Please note that lots of parameters are dependant on server properties that are set by its configuration file (discussed later).
+
 User can also select from two type of trees: GAVL (generated AVL tree) and GSA (generated sorted array). GSA tree can be created statically
 during code generation and be saved in microcontroller's flash memory, GAVL is created at runtime during application start.
 
 Currently all blocks' parameters/inputs/outputs are propagated to the SHV tree and it is not possible to select what parameters should be read only.
+
+## Using SHV with pysimCoder
+
+This section describes SHV related operations after pysimCoder application is created (with make SHV=1 command and set up SHV options). As desrcibed in previous sections, applications **shvbroker** and **shvapp** are required to use SHV in pysimCoder.
+
+Application **shvbroker**, which sends requests (methods) to the clients, can be set up by following commands.
+
+```
+git clone https://github.com/silicon-heaven/shvapp.git
+git submodule update --init --recursive
+qmake -r
+make
+cd bin
+./shvbroker --config-dir ../shvbroker/etc/shv/shvbroker/ -v rpcmsg
+```
+
+The last command runs the broker. Path `../shvbroker/etc/shv/shvbroker/` contains configuration options for the broker as login name, login password, port and so on. Those are the options that are put in pysimCoder GUI. PysimCoder currently supports only plain password, support for SHA-1 hash is not added yet. Another application we need to use is shvapp.
+
+```
+git clone https://github.com/silicon-heaven/shvspy
+git submodule update --init --recursive
+qmake -r
+make
+cd bin
+LD_LIBRARY_PATH=../lib/ ./shvspy -v rpcmsg
+```
+
+Once again the last command runs the application. It opens a GUI to which user can add a new server and connect to it (server's parameters are again the ones from broker's configuration file). The user can run his pysimCoder application on Linux or NuttX and browse throught the SHV tree and change model's parameters or see his inputs/outputs.
