@@ -58,6 +58,7 @@ Application **shvbroker**, which sends requests (methods) to the clients, can be
 
 ```
 git clone https://github.com/silicon-heaven/shvapp.git
+cd shvspy
 git submodule update --init --recursive
 qmake -r
 make
@@ -65,10 +66,11 @@ cd bin
 ./shvbroker --config-dir ../shvbroker/etc/shv/shvbroker/ -v rpcmsg
 ```
 
-The last command runs the broker. Path `../shvbroker/etc/shv/shvbroker/` contains configuration options for the broker as login name, login password, port and so on. Those are the options that are put in pysimCoder GUI. PysimCoder currently supports only plain password, support for SHA-1 hash is not added yet. Another application we need to use is shvapp.
+The last command runs the broker. Path `../shvbroker/etc/shv/shvbroker/` contains configuration options for the broker as login name, login password, port and so on. Those are the options that are put in pysimCoder GUI. PysimCoder currently supports only plain password, support for SHA-1 hash is not added yet. Another application we need to use is shvapp. This application requires [Qt 5.13](https://doc.qt.io/archives/qt-5.13/index.html) at minimum and [libqt5webkit5-dev](https://packages.ubuntu.com/jammy/libqt5webkit5-dev) to be installed.
 
 ```
 git clone https://github.com/silicon-heaven/shvspy
+cd shvspy
 git submodule update --init --recursive
 qmake -r
 make
