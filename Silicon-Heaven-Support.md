@@ -78,4 +78,6 @@ cd bin
 LD_LIBRARY_PATH=../lib/ ./shvspy -v rpcmsg
 ```
 
-Once again the last command runs the application. It opens a GUI to which user can add a new server and connect to it (server's parameters are again the ones from broker's configuration file). The user can run his pysimCoder application on Linux or NuttX and browse throught the SHV tree and change model's parameters or see his inputs/outputs.
+Once again the last command runs the application. It opens a GUI to which user can add a new server and connect to it (server's parameters are again the ones from broker's configuration file). The user can run his pysimCoder application on Linux or NuttX and browse throught the SHV tree and change model's parameters or see his inputs/outputs. The following image (taken from [shvspy repository](https://github.com/silicon-heaven/shvspy)) shows shvspy interface.
+
+![SHVSPy windows](https://user-images.githubusercontent.com/4949019/115882722-53c83980-a44d-11eb-8ed4-f75ca7c9b9e4.png)
