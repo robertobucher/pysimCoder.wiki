@@ -29,7 +29,9 @@ Broker interacts with the clients with so called methods (for ChainPack data for
 
 Silicon Heaven is currently supported for LinuxRT and NuttX targets. Compilation process in devices folder requires to run make with additional parameter:
 
-> make SHV=1
+```
+make SHV=1
+```
 
 This will automatically download necessary libraries and compile required files.
 
