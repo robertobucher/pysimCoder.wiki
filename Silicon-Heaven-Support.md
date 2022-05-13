@@ -1,4 +1,4 @@
-[Silicon Heaven](https://github.com/silicon-heaven) (SHV) is an open source infrastructure developed at Czech company [Elektroline](https://www.elektroline.cz/homepage.php). It implements ChainPack, an open remote procedure call protocol (RPC) for data serialization which is used in company's systems around the Europe.
+[Silicon Heaven](https://github.com/silicon-heaven) (SHV) is an open source infrastructure developed at Czech company [Elektroline](https://www.elektroline.cz/homepage.php). It implements ChainPack, an open remote procedure call protocol (RPC) for data serialization which is used in company's systems around the whole world.
 
 The support of SHV will be introduced to pysimCoder in the upcoming days. It allows the user the runtime monitoring and tuning of model parameters and the introspection of designed diagram. This wiki page can be used as a step by step manual how to successfully run pysimCoder
 application with implemented SHV infrastructure.
