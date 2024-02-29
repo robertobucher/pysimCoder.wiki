@@ -54,30 +54,38 @@ Currently all blocks' parameters/inputs/outputs are propagated to the SHV tree a
 
 ## Using SHV with pysimCoder
 
-This section describes SHV related operations after pysimCoder application is created (with make SHV=1 command and set up SHV options). As desrcibed in previous sections, applications **shvbroker** and **shvapp** are required to use SHV in pysimCoder.
+This section describes SHV related operations after pysimCoder application is created (with make SHV=1 command and set up SHV options). As desrcibed in previous sections, applications **shvbroker** and **shvspy** are required to use SHV in pysimCoder.
 
-Application **shvbroker**, which sends requests (methods) to the clients, can be set up by following commands.
+Application **shvbroker**, which redirects requests (methods) between clients, can be set up by following commands.
 
 ```
 git clone https://github.com/silicon-heaven/shvapp.git
-cd shvspy
+cd shvapp
 git submodule update --init --recursive
-qmake -r
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=.. ..
 make
-cd bin
+make install
+cd ../bin
 ./shvbroker --config-dir ../shvbroker/etc/shv/shvbroker/ -v rpcmsg
+
 ```
 
-The last command runs the broker. Path `../shvbroker/etc/shv/shvbroker/` contains configuration options for the broker as login name, login password, port and so on. Those are the options that are put in pysimCoder GUI. PysimCoder currently supports only plain password, support for SHA-1 hash is not added yet. Another application we need to use is shvapp. This application requires [Qt 5.13](https://doc.qt.io/archives/qt-5.13/index.html) at minimum and [libqt5webkit5-dev](https://packages.ubuntu.com/jammy/libqt5webkit5-dev) to be installed.
+The last command runs the broker. Path `../shvbroker/etc/shv/shvbroker/` contains configuration options for the broker as login name, login password, port and so on. Those are the options that are put in pysimCoder GUI. PysimCoder currently supports only plain password, support for SHA-1 hash is not added yet. Another application we need to use is **shvspy**. Note that this application may require new QT6 packages to be installed on your system. You may also use Nix to obtain those packages.
 
 ```
 git clone https://github.com/silicon-heaven/shvspy
 cd shvspy
 git submodule update --init --recursive
-qmake -r
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=.. ..
 make
-cd bin
-LD_LIBRARY_PATH=../lib/ ./shvspy -v rpcmsg
+make install
+cd ../bin
+LD_LIBRARY_PATH=../lib ./shvspy -v rpcmsg
+
 ```
 
 Once again the last command runs the application. It opens a GUI to which user can add a new server and connect to it (server's parameters are again the ones from broker's configuration file). The user can run his pysimCoder application on Linux or NuttX and browse throught the SHV tree and change model's parameters or see his inputs/outputs. The following image (taken from [shvspy repository](https://github.com/silicon-heaven/shvspy)) shows shvspy interface.
