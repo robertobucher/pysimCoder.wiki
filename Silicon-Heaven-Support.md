@@ -50,7 +50,7 @@ Please note that lots of parameters are dependant on server properties that are 
 User can also select from two type of trees: GAVL (generated AVL tree) and GSA (generated sorted array). GSA tree can be created statically
 during code generation and be saved in microcontroller's flash memory, GAVL is created at runtime during application start.
 
-Currently all blocks' parameters/inputs/outputs are propagated to the SHV tree and it is not possible to select what parameters should be read only.
+Currently all blocks' double parameters and inputs/outputs are propagated to the SHV tree and it is not possible to select what parameters should be read only.
 
 ## Using SHV with pysimCoder
 
